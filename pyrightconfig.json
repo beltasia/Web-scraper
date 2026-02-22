@@ -1,0 +1,9 @@
+{
+  "include": ["src", "examples", "tests"],
+  "ignore": ["output", ".venv", "venv"],
+  "pythonVersion": "3.8",
+  "pythonPlatform": "Windows",
+  "typeCheckingMode": "basic",
+  "reportMissingImports": false,
+  "reportMissingTypeStubs": false
+}

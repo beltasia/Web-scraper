@@ -1,0 +1,29 @@
+{
+    "scraper": {
+        "rate_limit": 1.0,
+        "timeout": 10,
+        "verify_robots": true,
+        "max_retries": 3,
+        "retry_backoff": 1,
+        "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.124 Safari/537.36"
+    },
+    "export": {
+        "output_dir": "output",
+        "formats": ["json", "csv", "excel", "html"],
+        "overwrite": false
+    },
+    "pagination": {
+        "max_pages": 10,
+        "items_per_page": 20,
+        "method": "page"
+    },
+    "reporting": {
+        "title": "Web Scraping Report",
+        "include_statistics": true,
+        "include_charts": false
+    },
+    "logging": {
+        "level": "INFO",
+        "file": "logs/scraper.log"
+    }
+}
